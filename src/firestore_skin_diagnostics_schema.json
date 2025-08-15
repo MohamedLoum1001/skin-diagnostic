@@ -1,0 +1,65 @@
+{
+  "userInfos": {
+    "{userId}": {
+      "nom": "Dupont",
+      "prenom": "Alice",
+      "email": "alice.dupont@example.com",
+      "role": "client", 
+      "diagnostics": {
+        "subCollection": {
+          "{diagnosticId}": {
+            "diagnosticPhotoUrl": "https://cloudinary.com/photo1.jpg",
+            "scores": {
+              "hydration": 85,
+              "elasticity": 78,
+              "pigmentation": 65,
+              "imperfections": 40,
+              "uniformity": 90
+            },
+            "proUserId": "PRO-ABCD1234",
+            "patientInfo": {
+              "nom": "Martin",
+              "prenom": "Jean",
+              "telephone": "+33611223344"
+            },
+            "recommendedProduct": {
+              "barcode": "1234567890123",
+              "productName": "Crème Hydratante"
+            },
+            "date": "2025-08-15T10:30:00Z"
+          }
+        }
+      }
+    },
+    "{proUserId}": {
+      "nom": "Durand",
+      "prenom": "Sophie",
+      "email": "pro.sophie@example.com",
+      "role": "professionnel",
+      "diagnostics": {
+        "subCollection": {
+          "{diagnosticId}": {
+            "diagnosticPhotoUrl": "https://cloudinary.com/photo2.jpg",
+            "scores": {
+              "hydration": 70,
+              "elasticity": 72,
+              "pigmentation": 60,
+              "imperfections": 55,
+              "uniformity": 80
+            },
+            "patientInfo": {
+              "nom": "Lemoine",
+              "prenom": "Claire",
+              "telephone": "+33655667788"
+            },
+            "recommendedProduct": {
+              "barcode": "9876543210987",
+              "productName": "Sérum Éclat"
+            },
+            "date": "2025-08-14T09:15:00Z"
+          }
+        }
+      }
+    }
+  }
+}
